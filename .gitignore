@@ -1,0 +1,27 @@
+# Artefactos de compilação Android
+android/build/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Chaves de assinatura (nunca versionar)
+*.keystore
+*.jks
+
+# Ícone gerado por android/make_icon.py
+android/assets/
+android/res/mipmap-*/ic_launcher.png
+android/res/mipmap-*/ic_launcher_foreground.png
+android/res/mipmap-*/ic_launcher_round.png
+
+# Sistema / editores
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.vscode/
+
+# Metadados locais de sincronização
+*.muse-github-snapshot-sync.json
